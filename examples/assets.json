@@ -1,0 +1,65 @@
+[
+  {
+    "id": "asset-001",
+    "name": "dev-data-bucket",
+    "environment": "dev",
+    "criticality": "low",
+    "data_classification": "internal",
+    "owner_team": "data-platform",
+    "internet_facing": true
+  },
+  {
+    "id": "asset-002",
+    "name": "payments-api-prod-data",
+    "environment": "prod",
+    "criticality": "critical",
+    "data_classification": "restricted",
+    "owner_team": "payments-platform",
+    "internet_facing": true
+  },
+  {
+    "id": "asset-003",
+    "name": "payments-api-iam-role",
+    "environment": "prod",
+    "criticality": "critical",
+    "data_classification": "restricted",
+    "owner_team": "payments-platform",
+    "internet_facing": false
+  },
+  {
+    "id": "asset-004",
+    "name": "analytics-service-dev",
+    "environment": "dev",
+    "criticality": "low",
+    "data_classification": "internal",
+    "owner_team": "analytics-team",
+    "internet_facing": false
+  },
+  {
+    "id": "asset-005",
+    "name": "prod-vpc-firewall",
+    "environment": "prod",
+    "criticality": "critical",
+    "data_classification": "confidential",
+    "owner_team": "platform-infra",
+    "internet_facing": false
+  },
+  {
+    "id": "asset-006",
+    "name": "auth-service",
+    "environment": "staging",
+    "criticality": "medium",
+    "data_classification": "confidential",
+    "owner_team": "auth-team",
+    "internet_facing": false
+  },
+  {
+    "id": "asset-007",
+    "name": "api-gateway-staging",
+    "environment": "staging",
+    "criticality": "medium",
+    "data_classification": "internal",
+    "owner_team": "platform-team",
+    "internet_facing": true
+  }
+]
