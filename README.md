@@ -1,6 +1,6 @@
 # Autonomous Defense Policy Agent
 
-A working demo of a **policy-governed autonomous security system** — the companion code for the blog post [*Autonomous Defense Without Autonomous Risk*](https://woxff.github.io/autonomous-defense-policy-agent/2026/04/28/autonomous-defense-without-autonomous-risk/).
+A working demo of a **policy-governed autonomous security system** — the companion code for the blog post [*Autonomous Defense Without Autonomous Risk*](https://woxff.github.io/security-blog/2026/04/28/autonomous-defense-without-autonomous-risk/).
 
 The core idea:
 
@@ -162,6 +162,6 @@ Every run writes `audit/audit_log.jsonl`. Each record includes the event type, f
 
 ## Related
 
-- Blog post: [Autonomous Defense Without Autonomous Risk](https://woxff.github.io/autonomous-defense-policy-agent/2026/04/28/autonomous-defense-without-autonomous-risk/)
+- Blog post: [Autonomous Defense Without Autonomous Risk](https://woxff.github.io/security-blog/2026/04/28/autonomous-defense-without-autonomous-risk/)
 - Policy reference: [OWASP AI Agent Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html)
-- IAM design companion: [IAM Design for Multi-Tenant AI Platforms](https://woxff.github.io/autonomous-defense-policy-agent/2026/04/28/iam-for-multi-tenant-ai-platforms/)
+- IAM design companion: [IAM Design for Multi-Tenant AI Platforms](https://woxff.github.io/security-blog/2026/04/21/iam-for-multi-tenant-ai-platforms/)
